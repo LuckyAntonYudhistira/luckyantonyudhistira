@@ -2,7 +2,7 @@
 
 ![luckyanton](img/lucky-banner.png) 
 - Now I'm working on **Cybersecurity Engineer**
-- I'm currently learning **Frontend Developer** for languge [**Javasript**](javascipt.com)
+- I'm currently learning **Frontend Developer** for mylanguge [**Javasript**](javascipt.com)
 
 ### Skill
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,typescript,go)](https://skillicons.dev)
